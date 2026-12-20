@@ -1,3 +1,19 @@
+## Author
+
+**Gayane Vardanyan**
+
+French University in Armenia (UFAR)
+
+Faculty of Informatics and Applied Mathematics
+
+Machine Learning Project
+
+## Supervisors
+
+Varazdat Avetisyan and Varuzhan Baghdasaryan
+
+---
+
 # Electricity Demand Forecasting Using Weather Data
 
 [Open Interactive Prediction Website](https://gayanev97.github.io/Electricity-Demand-Prediction/) | [Open in Google Colab](https://colab.research.google.com/drive/1uvNnEeChlh1XnLmiuNx1KL3d_YSdxbJu?usp=sharing)
@@ -203,19 +219,4 @@ Gradient Boosting with weather data achieved the best test performance among the
 
 Future improvements could include multiple years of historical data, additional weather stations and more advanced forecasting techniques.
 
----
 
-## Author
-
-**Gayane Vardanyan**
-
-French University in Armenia (UFAR)
-
-Faculty of Informatics and Applied Mathematics
-
-Machine Learning Project
-
-## Supervisors
-
-- Varazdat Avetisyan
-- Varuzhan Baghdasaryan
