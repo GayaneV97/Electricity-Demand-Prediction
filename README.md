@@ -162,7 +162,7 @@ The application runs directly in the browser without requiring Google Colab or l
 
 ### Google Colab
 
-[Open the complete project in Google Colab](https://colab.research.google.com/github/GayaneV97/Electricity-Demand-Prediction/blob/main/Electricity_Demand_Forecasting_%282%29.ipynb)
+[Open the complete project in Google Colab](https://colab.research.google.com/drive/1uvNnEeChlh1XnLmiuNx1KL3d_YSdxbJu?usp=sharing)
 
 1. Open the notebook.
 2. Connect to the Google Colab runtime.
