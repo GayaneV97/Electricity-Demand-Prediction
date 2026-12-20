@@ -1,6 +1,6 @@
 # Electricity Demand Forecasting Using Weather Data
 
-[Open Interactive Prediction Website](https://gayanev97.github.io/Electricity-Demand-Prediction/) | [Open in Google Colab](https://colab.research.google.com/github/GayaneV97/Electricity-Demand-Prediction/blob/main/Electricity_Demand_Forecasting_%282%29.ipynb)
+[Open Interactive Prediction Website](https://gayanev97.github.io/Electricity-Demand-Prediction/) | [Open in Google Colab](https://colab.research.google.com/drive/1uvNnEeChlh1XnLmiuNx1KL3d_YSdxbJu?usp=sharing)
 
 ## 1. Project Overview
 
